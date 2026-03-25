@@ -1,0 +1,33 @@
+# Environment and build artifacts
+.venv/
+node_modules/
+dist/
+build/
+.vscode/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+test.pdf
+dump_data_info.py
+diag_import.py
+output.log
+error.log
+
+# Data artifacts
+dataset/temp_extract/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env

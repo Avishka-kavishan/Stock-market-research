@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+transformers
+torch
+pandas
+sentencepiece
+langdetect
+datasets
+scikit-learn
+accelerate
+evaluate
